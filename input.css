@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  
+  --color-my-blue: #003366; 
+}
+
+@layer components {
+  
+  .tab-btn {
+    @apply px-4 py-2 text-sm font-medium border-b-2 transition;
+  }
+
+  .tab-active {
+    @apply tab-btn border-my-blue text-my-blue;
+  }
+
+  .tab-inactive {
+    @apply tab-btn border-transparent text-gray-500 hover:border-blue-300 hover:text-blue-600;
+  }
+}
